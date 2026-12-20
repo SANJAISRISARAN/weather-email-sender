@@ -8,5 +8,21 @@
   ],
   "location_name": "Tirupur, Tamil Nadu",
   "latitude": 11.1,
-  "longitude": 77.35
+  "longitude": 77.35,
+  "enabled_plugins": [
+    "weather_report",
+    "international_news",
+    "indian_news"
+  ],
+  "plugin_settings": {
+    "weather_report": {
+      "include_air_quality": true
+    },
+    "international_news": {
+      "max_items": 8
+    },
+    "indian_news": {
+      "max_items": 8
+    }
+  }
 }
